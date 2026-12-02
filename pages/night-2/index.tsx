@@ -160,7 +160,7 @@ export default function NightIndex() {
           <li><a href="/club/sillim-grandprix-night-1/">신림그랑프리나이트</a></li>
           <li><a href="/booking/sillim-grandprix-night-4/">신림그랑프리나이트</a></li>
           <li><a href="/booking/yeongdeungpo-terminal-night/">영등포터미널나이트</a></li>
-          <li><a href="/club/cheongdam-night-2/">청담나이트</a></li>
+          <li><a href="/club/cheongdam-night-3/">청담나이트</a></li>
           <li><a href="/booking/cheongdam-night-5/">청담나이트</a></li>
         </ul>
         <h3 style={{ fontSize: ".95rem", margin: "16px 0 8px", opacity: .75 }}>경기·인천</h3>
@@ -170,7 +170,7 @@ export default function NightIndex() {
           <li><a href="/club/suwon-chancedome-night-2/">수원찬스돔나이트</a></li>
           <li><a href="/booking/suwon-chancedome-night-2/">수원찬스돔나이트</a></li>
           <li><a href="/booking/suwon-korea-night-2/">수원코리아나이트</a></li>
-          <li><a href="/club/ansan-hit-night-2/">안산히트나이트</a></li>
+          <li><a href="/club/ansan-hit-night-3/">안산히트나이트</a></li>
           <li><a href="/booking/ansan-hit-night-2/">안산히트나이트</a></li>
           <li><a href="/booking/osan-hobak-night-2/">오산호박나이트</a></li>
           <li><a href="/booking/osan-hobak-night-1/">오산호박나이트</a></li>
@@ -197,12 +197,12 @@ export default function NightIndex() {
         <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(190px,1fr))", gap: "8px 16px", fontSize: ".92rem" }}>
           <li><a href="/booking/gumi-hobak-night-2/">구미호박나이트</a></li>
           <li><a href="/booking/daegu-hobak-night/">대구호박나이트</a></li>
-          <li><a href="/club/busan-asiad-night-2/">부산아시아드나이트</a></li>
+          <li><a href="/club/busan-asiad-night-3/">부산아시아드나이트</a></li>
           <li><a href="/booking/busan-asiad-night-4/">부산아시아드나이트</a></li>
           <li><a href="/booking/ulsan-newworld-night/">울산뉴월드나이트</a></li>
           <li><a href="/night/ulsan-champion-night/">울산챔피언나이트</a></li>
           <li><a href="/booking/ulsan-champion-night-6/">울산챔피언나이트</a></li>
-          <li><a href="/club/changwon-lululala-night-2/">창원룰루랄라나이트</a></li>
+          <li><a href="/club/changwon-lululala-night-3/">창원룰루랄라나이트</a></li>
           <li><a href="/booking/changwon-lululala-night-3/">창원룰루랄라나이트</a></li>
         </ul>
         <h3 style={{ fontSize: ".95rem", margin: "16px 0 8px", opacity: .75 }}>호남·제주</h3>
@@ -213,7 +213,7 @@ export default function NightIndex() {
         </ul>
         <h3 style={{ fontSize: ".95rem", margin: "16px 0 8px", opacity: .75 }}>그 밖의 지역</h3>
         <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(190px,1fr))", gap: "8px 16px", fontSize: ".92rem" }}>
-          <li><a href="/club/bulgwang-hobak-night-2/">불광동호박나이트</a></li>
+          <li><a href="/club/bulgwang-hobak-night-3/">불광동호박나이트</a></li>
           <li><a href="/booking/bulgwang-hobak-night-4/">불광동호박나이트</a></li>
         </ul>
       </nav>
