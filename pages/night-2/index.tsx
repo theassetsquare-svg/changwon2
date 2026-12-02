@@ -178,16 +178,16 @@ export default function NightIndex() {
           <li><a href="/booking/uijeongbu-hangukgwan-night-2/">의정부한국관나이트</a></li>
           <li><a href="/booking/indeogwon-gukbingwan-night/">인덕원국빈관나이트</a></li>
           <li><a href="/booking/incheon-arabian-night-2/">인천아라비안나이트</a></li>
-          <li><a href="/club/ilsan-shampoo-night-2/">일산샴푸나이트</a></li>
+          <li><a href="/club/ilsan-shampoo-night-3/">일산샴푸나이트</a></li>
           <li><a href="/booking/ilsan-shampoo-night-2/">일산샴푸나이트</a></li>
           <li><a href="/booking/paju-skydome-night-2/">파주야당스카이돔나이트</a></li>
           <li><a href="/booking/pyeongtaek-hobak-night-2/">평택호박나이트</a></li>
         </ul>
         <h3 style={{ fontSize: ".95rem", margin: "16px 0 8px", opacity: .75 }}>충청</h3>
         <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(190px,1fr))", gap: "8px 16px", fontSize: ".92rem" }}>
-          <li><a href="/club/daejeon-seven-night-2/">대전세븐나이트</a></li>
+          <li><a href="/club/daejeon-seven-night-3/">대전세븐나이트</a></li>
           <li><a href="/booking/daejeon-seven-night-4/">대전세븐나이트</a></li>
-          <li><a href="/club/daejeon-one-night-2/">대전원나이트</a></li>
+          <li><a href="/club/daejeon-one-night-3/">대전원나이트</a></li>
           <li><a href="/booking/daejeon-one-night-2/">대전원나이트</a></li>
           <li><a href="/booking/cheonan-stardome-night/">천안스타돔나이트</a></li>
           <li><a href="/booking/cheonan-korea-night/">천안코리아나이트</a></li>
