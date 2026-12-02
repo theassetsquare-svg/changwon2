@@ -155,7 +155,7 @@ export default function NightIndex() {
           <li><a href="/club/sangbong-hangukgwan-night-12/">상봉동한국관나이트</a></li>
           <li><a href="/club/sangbong-hangukgwan-night-12/">상봉동한국관나이트</a></li>
           <li><a href="/booking/seongnam-shampoo-night-2/">성남샴푸나이트</a></li>
-          <li><a href="/club/suyu-shampoo-night-2/">수유샴푸나이트</a></li>
+          <li><a href="/club/suyu-shampoo-night-3/">수유샴푸나이트</a></li>
           <li><a href="/booking/suyu-shampoo-night-2/">수유샴푸나이트</a></li>
           <li><a href="/club/sillim-grandprix-night-1/">신림그랑프리나이트</a></li>
           <li><a href="/booking/sillim-grandprix-night-4/">신림그랑프리나이트</a></li>
@@ -167,7 +167,7 @@ export default function NightIndex() {
         <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(190px,1fr))", gap: "8px 16px", fontSize: ".92rem" }}>
           <li><a href="/booking/guri-hobak-night-2/">구리호박나이트</a></li>
           <li><a href="/booking/bucheon-gorae-night-2/">부천고래나이트</a></li>
-          <li><a href="/club/suwon-chancedome-night-2/">수원찬스돔나이트</a></li>
+          <li><a href="/club/suwon-chancedome-night-3/">수원찬스돔나이트</a></li>
           <li><a href="/booking/suwon-chancedome-night-2/">수원찬스돔나이트</a></li>
           <li><a href="/booking/suwon-korea-night-2/">수원코리아나이트</a></li>
           <li><a href="/club/ansan-hit-night-3/">안산히트나이트</a></li>
