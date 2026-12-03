@@ -154,11 +154,11 @@ export default function NightIndex() {
           <li><a href="/booking/doksan-gukbingwan-night/">독산동국빈관나이트</a></li>
           <li><a href="/club/sangbong-hangukgwan-night-22/">상봉동한국관나이트</a></li>
           <li><a href="/club/sangbong-hangukgwan-night-22/">상봉동한국관나이트</a></li>
-          <li><a href="/booking/seongnam-shampoo-night-2/">성남샴푸나이트</a></li>
+          <li><a href="/booking/seongnam-shampoo-night-4/">성남샴푸나이트</a></li>
           <li><a href="/club/suyu-shampoo-night-3/">수유샴푸나이트</a></li>
           <li><a href="/booking/suyu-shampoo-night-2/">수유샴푸나이트</a></li>
           <li><a href="/club/sillim-grandprix-night-1/">신림그랑프리나이트</a></li>
-          <li><a href="/booking/sillim-grandprix-night-4/">신림그랑프리나이트</a></li>
+          <li><a href="/booking/sillim-grandprix-night-6/">신림그랑프리나이트</a></li>
           <li><a href="/booking/yeongdeungpo-terminal-night/">영등포터미널나이트</a></li>
           <li><a href="/club/cheongdam-night-3/">청담나이트</a></li>
           <li><a href="/booking/cheongdam-night-7/">청담나이트</a></li>
@@ -168,8 +168,8 @@ export default function NightIndex() {
           <li><a href="/booking/guri-hobak-night-3/">구리호박나이트</a></li>
           <li><a href="/booking/bucheon-gorae-night-3/">부천고래나이트</a></li>
           <li><a href="/club/suwon-chancedome-night-3/">수원찬스돔나이트</a></li>
-          <li><a href="/booking/suwon-chancedome-night-2/">수원찬스돔나이트</a></li>
-          <li><a href="/booking/suwon-korea-night-2/">수원코리아나이트</a></li>
+          <li><a href="/booking/suwon-chancedome-night-3/">수원찬스돔나이트</a></li>
+          <li><a href="/booking/suwon-korea-night-3/">수원코리아나이트</a></li>
           <li><a href="/club/ansan-hit-night-3/">안산히트나이트</a></li>
           <li><a href="/booking/ansan-hit-night-3/">안산히트나이트</a></li>
           <li><a href="/booking/osan-hobak-night-3/">오산호박나이트</a></li>
@@ -181,7 +181,7 @@ export default function NightIndex() {
           <li><a href="/club/ilsan-shampoo-night-3/">일산샴푸나이트</a></li>
           <li><a href="/booking/ilsan-shampoo-night-3/">일산샴푸나이트</a></li>
           <li><a href="/booking/paju-skydome-night-3/">파주야당스카이돔나이트</a></li>
-          <li><a href="/booking/pyeongtaek-hobak-night-2/">평택호박나이트</a></li>
+          <li><a href="/booking/pyeongtaek-hobak-night-3/">평택호박나이트</a></li>
         </ul>
         <h3 style={{ fontSize: ".95rem", margin: "16px 0 8px", opacity: .75 }}>충청</h3>
         <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(190px,1fr))", gap: "8px 16px", fontSize: ".92rem" }}>
