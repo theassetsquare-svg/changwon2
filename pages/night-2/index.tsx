@@ -172,15 +172,15 @@ export default function NightIndex() {
           <li><a href="/booking/suwon-korea-night-2/">수원코리아나이트</a></li>
           <li><a href="/club/ansan-hit-night-3/">안산히트나이트</a></li>
           <li><a href="/booking/ansan-hit-night-3/">안산히트나이트</a></li>
-          <li><a href="/booking/osan-hobak-night-2/">오산호박나이트</a></li>
+          <li><a href="/booking/osan-hobak-night-3/">오산호박나이트</a></li>
           <li><a href="/booking/osan-hobak-night-1/">오산호박나이트</a></li>
           <li><a href="/booking/uijeongbu-baekakgwan-night/">의정부백악관나이트</a></li>
           <li><a href="/booking/uijeongbu-hangukgwan-night-2/">의정부한국관나이트</a></li>
           <li><a href="/booking/indeogwon-gukbingwan-night/">인덕원국빈관나이트</a></li>
-          <li><a href="/booking/incheon-arabian-night-2/">인천아라비안나이트</a></li>
+          <li><a href="/booking/incheon-arabian-night-3/">인천아라비안나이트</a></li>
           <li><a href="/club/ilsan-shampoo-night-3/">일산샴푸나이트</a></li>
           <li><a href="/booking/ilsan-shampoo-night-3/">일산샴푸나이트</a></li>
-          <li><a href="/booking/paju-skydome-night-2/">파주야당스카이돔나이트</a></li>
+          <li><a href="/booking/paju-skydome-night-3/">파주야당스카이돔나이트</a></li>
           <li><a href="/booking/pyeongtaek-hobak-night-2/">평택호박나이트</a></li>
         </ul>
         <h3 style={{ fontSize: ".95rem", margin: "16px 0 8px", opacity: .75 }}>충청</h3>
