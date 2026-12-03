@@ -179,7 +179,7 @@ export default function NightIndex() {
           <li><a href="/booking/indeogwon-gukbingwan-night/">인덕원국빈관나이트</a></li>
           <li><a href="/booking/incheon-arabian-night-2/">인천아라비안나이트</a></li>
           <li><a href="/club/ilsan-shampoo-night-3/">일산샴푸나이트</a></li>
-          <li><a href="/booking/ilsan-shampoo-night-2/">일산샴푸나이트</a></li>
+          <li><a href="/booking/ilsan-shampoo-night-3/">일산샴푸나이트</a></li>
           <li><a href="/booking/paju-skydome-night-2/">파주야당스카이돔나이트</a></li>
           <li><a href="/booking/pyeongtaek-hobak-night-2/">평택호박나이트</a></li>
         </ul>
