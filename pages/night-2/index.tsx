@@ -156,7 +156,7 @@ export default function NightIndex() {
           <li><a href="/club/sangbong-hangukgwan-night-22/">상봉동한국관나이트</a></li>
           <li><a href="/booking/seongnam-shampoo-night-4/">성남샴푸나이트</a></li>
           <li><a href="/club/suyu-shampoo-night-3/">수유샴푸나이트</a></li>
-          <li><a href="/booking/suyu-shampoo-night-2/">수유샴푸나이트</a></li>
+          <li><a href="/booking/suyu-shampoo-night-3/">수유샴푸나이트</a></li>
           <li><a href="/club/sillim-grandprix-night-1/">신림그랑프리나이트</a></li>
           <li><a href="/booking/sillim-grandprix-night-6/">신림그랑프리나이트</a></li>
           <li><a href="/booking/yeongdeungpo-terminal-night/">영등포터미널나이트</a></li>
@@ -175,7 +175,7 @@ export default function NightIndex() {
           <li><a href="/booking/osan-hobak-night-3/">오산호박나이트</a></li>
           <li><a href="/booking/osan-hobak-night-1/">오산호박나이트</a></li>
           <li><a href="/booking/uijeongbu-baekakgwan-night/">의정부백악관나이트</a></li>
-          <li><a href="/booking/uijeongbu-hangukgwan-night-2/">의정부한국관나이트</a></li>
+          <li><a href="/booking/uijeongbu-hangukgwan-night-3/">의정부한국관나이트</a></li>
           <li><a href="/booking/indeogwon-gukbingwan-night/">인덕원국빈관나이트</a></li>
           <li><a href="/booking/incheon-arabian-night-3/">인천아라비안나이트</a></li>
           <li><a href="/club/ilsan-shampoo-night-3/">일산샴푸나이트</a></li>
@@ -201,7 +201,7 @@ export default function NightIndex() {
           <li><a href="/booking/busan-asiad-night-7/">부산아시아드나이트</a></li>
           <li><a href="/booking/ulsan-newworld-night/">울산뉴월드나이트</a></li>
           <li><a href="/night/ulsan-champion-night/">울산챔피언나이트</a></li>
-          <li><a href="/booking/ulsan-champion-night-6/">울산챔피언나이트</a></li>
+          <li><a href="/booking/ulsan-champion-night-10/">울산챔피언나이트</a></li>
           <li><a href="/club/changwon-lululala-night-3/">창원룰루랄라나이트</a></li>
           <li><a href="/booking/changwon-lululala-night-3/">창원룰루랄라나이트</a></li>
         </ul>
