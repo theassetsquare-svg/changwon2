@@ -214,7 +214,7 @@ export default function NightIndex() {
         <h3 style={{ fontSize: ".95rem", margin: "16px 0 8px", opacity: .75 }}>그 밖의 지역</h3>
         <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(190px,1fr))", gap: "8px 16px", fontSize: ".92rem" }}>
           <li><a href="/club/bulgwang-hobak-night-3/">불광동호박나이트</a></li>
-          <li><a href="/booking/bulgwang-hobak-night-4/">불광동호박나이트</a></li>
+          <li><a href="/booking/bulgwang-hobak-night-7/">불광동호박나이트</a></li>
         </ul>
       </nav>
     </>
