@@ -22,9 +22,13 @@ function BookingBar안쪽({ venue }: { venue: BookingVenue }) {
   if (venue.contact) {
     return (
       <div className="callbar" role="complementary" aria-label="전화 연결">
+        {venue.contact.rel ? (
+          <a href={`tel:${venue.contact.tel}`} aria-label={`전화 걸기 ${venue.contact.phone}`}>{venue.contact.phone}</a>
+        ) : (
         <a href={`tel:${venue.contact.tel}`}>
           📞 {venue.name} {venue.contact.nick} {venue.contact.phone}
         </a>
+        )}
       </div>
     );
   }

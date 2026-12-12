@@ -392,6 +392,11 @@ function 읽기전정리(venue: BookingVenue, facts: [string, string][], 씨: st
   return { h2: 제목들[자리], 본문: 줄 };
 }
 
+/** [유재석홍길동 2026-12-13] 이 쪽에만 붙는 예약담당 연락처(장부 광고주 아님) — 「광고」 라벨 0 · 바 = 가게 예약담당 닉 번호 · 관계 고지 = rel */
+const 쪽광고: Record<string, { nick: string; phone: string; tel: string; rel: string; ogAlt: string }> = {
+  "/booking/dapsimni-miracle-night/": { nick: "유재석", phone: "010-8156-6558", tel: "01081566558", rel: "이 페이지의 예약 연락처는 답십리미라클나이트 예약담당 유재석이 직접 낸 번호로, 업소 제공 정보를 그대로 실었습니다(확인일 2026-12-13). 현장 상황과 다를 수 있으니 방문 전에 확인이 필요합니다.", ogAlt: "답십리미라클나이트 · 유재석 · 010-8156-6558" },
+  "/booking/daejeon-one-night-4/": { nick: "홍길동", phone: "010-3242-1504", tel: "01032421504", rel: "이 페이지의 예약 연락처는 대전원나이트 예약담당 홍길동이 직접 낸 번호로, 업소 제공 정보를 그대로 실었습니다(확인일 2026-12-13). 현장 상황과 다를 수 있으니 방문 전에 확인이 필요합니다.", ogAlt: "대전원나이트 · 홍길동 · 010-3242-1504" },
+};
 /** 2026-09-25 — 장부(naver-watch data/shops)의 verified 값만. 없으면 undefined(쪽에서 뺀다) */
 type 확인가게 = { name: string; isAdvertiser: boolean; address?: string; openingHours?: string; telephone?: string; nickname?: string };
 export function 확인값(name: string): 확인가게 | undefined {
@@ -450,8 +455,10 @@ export default function BookingVenuePage({
 }) {
   const 표 = useThumb();   /* 2026-09-24 쪽마다 고유 카드 */
   const s = useSalt();
-  const venue = 확인가게로(원래);
-  const path = 이주소 ?? bookingPath(venue.slug);
+  const 기본 = 확인가게로(원래);
+  const path = 이주소 ?? bookingPath(기본.slug);
+  const 쪽광 = 쪽광고[path];
+  const venue = (쪽광 ? { ...기본, contact: { nick: 쪽광.nick, phone: 쪽광.phone, tel: 쪽광.tel, rel: 쪽광.rel }, ogAlt: 쪽광.ogAlt, group: "A" } : 기본) as BookingVenue;
   const related = (() => {
     const out = venue.related.map((x) => BOOKING_BY_SLUG[x]).filter(Boolean) as BookingVenue[];
     if (out.length < 6) {
@@ -541,7 +548,7 @@ export default function BookingVenuePage({
         </nav>
 
         <article>
-          {venue.contact ? (
+          {venue.contact && !venue.contact.rel ? (
             <p
               className="ad-label"
               style={{
@@ -592,7 +599,7 @@ export default function BookingVenuePage({
                 {facts.map(([k, v], i) => (
                   <tr key={i}>
                     <th scope="row">{k}</th>
-                    <td>{v}</td>
+                    <td>{k === "문의" && venue.contact?.rel ? <a href={`tel:${venue.contact.tel}`}>{v}</a> : v}</td>
                   </tr>
                 ))}
               </tbody>
@@ -634,7 +641,7 @@ export default function BookingVenuePage({
             <span data-r="close">{한줄}</span>
           </div>
           <p data-frame="1" className="bk-checked">
-            {venue.contact ? "광고 · 업소 담당자 제공 연락처 · " : "공개된 자료 기준 · 업소와 제휴 관계 없음 · "}
+            {venue.contact?.rel ? "업소 제공 정보 · " : venue.contact ? "광고 · 업소 담당자 제공 연락처 · " : "공개된 자료 기준 · 업소와 제휴 관계 없음 · "}
             확인일 <time dateTime="2026-09-25">2026년 9월 25일</time>.
             운영 사정에 따라 내용은 바뀔 수 있습니다.
           </p>
@@ -672,7 +679,7 @@ export default function BookingVenuePage({
       </main>
       </>, s)}
 
-      <NightFooter 광고쪽={!!venue.contact} />
+      <NightFooter 광고쪽={!!venue.contact} 고지={venue.contact?.rel} />
       <BookingBar venue={venue} />
     </>
   );
