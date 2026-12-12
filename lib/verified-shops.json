@@ -97,7 +97,11 @@
   "답십리미라클나이트": {
    "id": "dapsimni-miracle",
    "name": "답십리미라클나이트",
-   "isAdvertiser": false,
+   "isAdvertiser": true,
+   "telephone": "010-8156-6558",
+   "nickname": "유재석",
+   "checkedAt": "2026-12-13",
+   "표시": "예약담당",
    "address": "서울 동대문구 고미술로 99",
    "openingHours": "매일 오후 7시~새벽 5시"
   },

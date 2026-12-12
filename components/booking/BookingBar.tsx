@@ -19,6 +19,14 @@ function BookingHomeBar안쪽() {
 }
 
 function BookingBar안쪽({ venue }: { venue: BookingVenue }) {
+  if (venue.contact && venue.contact.표시) {
+    /* 2026-12-13 — 고정 전화바 = 번호만(config/autopilot.json 페이지규칙.고정전화바 · 대표님 2026-10-08 21:34) */
+    return (
+      <div className="callbar" role="complementary" aria-label="전화 연결">
+        <a href={`tel:${venue.contact.tel}`} aria-label={`전화 걸기 ${venue.contact.phone}`}>{venue.contact.phone}</a>
+      </div>
+    );
+  }
   if (venue.contact) {
     return (
       <div className="callbar" role="complementary" aria-label="전화 연결">

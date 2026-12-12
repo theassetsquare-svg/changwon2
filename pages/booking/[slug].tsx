@@ -393,7 +393,7 @@ function 읽기전정리(venue: BookingVenue, facts: [string, string][], 씨: st
 }
 
 /** 2026-09-25 — 장부(naver-watch data/shops)의 verified 값만. 없으면 undefined(쪽에서 뺀다) */
-type 확인가게 = { name: string; isAdvertiser: boolean; address?: string; openingHours?: string; telephone?: string; nickname?: string; checkedAt?: string };
+type 확인가게 = { name: string; isAdvertiser: boolean; address?: string; openingHours?: string; telephone?: string; nickname?: string; checkedAt?: string; 표시?: string };
 export function 확인값(name: string): 확인가게 | undefined {
   return (확인표 as { 가게: Record<string, 확인가게> }).가게[name];
 }
@@ -409,7 +409,7 @@ export function 확인가게로(venue: BookingVenue): BookingVenue {
     ageRange: undefined,
     station: undefined,
     floor: undefined,
-    contact: tel && 장?.nickname ? { nick: 장.nickname, phone: tel, tel: tel.replace(/\D/g, "") } : undefined,
+    contact: tel && 장?.nickname ? { nick: 장.nickname, phone: tel, tel: tel.replace(/\D/g, ""), ...(장.표시 ? { 표시: 장.표시 } : {}) } : undefined,
     group: tel ? "A" : "B",
   } as BookingVenue;
 }
@@ -474,7 +474,7 @@ export default function BookingVenuePage({
     ...(venue.hours ? ([["영업시간", venue.hours]] as [string, string][]) : []),
     ["출입 연령", venue.ageBadge ?? "성인 · 신분증 확인"],
     venue.contact
-      ? ["문의", `${venue.contact.nick} ${venue.contact.phone}`]
+      ? [venue.contact.표시 || "문의", `${venue.contact.nick} ${venue.contact.phone}`]
       : ["광고·제휴 입점 문의", "카카오톡 besta12"],
   ];
 
@@ -567,7 +567,7 @@ export default function BookingVenuePage({
                 fontSize: 12, color: "#c9a227", letterSpacing: ".04em",
               }}
             >
-              광고
+              {venue.contact.표시 || "광고"}
             </p>
           ) : null}
           <h1>{h1}</h1>
@@ -645,7 +645,7 @@ export default function BookingVenuePage({
           </div>
           {확인일 && venue.contact ? (
             <p data-frame="1" className="bk-checked">
-              {`이 페이지는 광고이며, 업소 제공 정보를 받아 실었습니다(담당 ${venue.contact.nick}). 확인일 `}<time dateTime={확인일}>{확인일}</time>{". 운영 사정에 따라 내용은 바뀔 수 있습니다."}
+              {venue.contact.표시 ? <>{`이 페이지의 예약 연락처는 ${venue.name} ${venue.contact.표시} ${venue.contact.nick}이 직접 낸 번호로, 업소 제공 정보를 그대로 실었습니다(확인일 `}<time dateTime={확인일}>{확인일}</time>{"). 현장 상황과 다를 수 있으니 방문 전에 확인이 필요합니다. 만 19세 미만은 출입할 수 없습니다."}</> : <>{`이 페이지는 광고이며, 업소 제공 정보를 받아 실었습니다(담당 ${venue.contact.nick}). 확인일 `}<time dateTime={확인일}>{확인일}</time>{". 운영 사정에 따라 내용은 바뀔 수 있습니다."}</>}
             </p>
           ) : (
             <p data-frame="1" className="bk-checked">
