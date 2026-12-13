@@ -9,6 +9,13 @@ import { AD_KAKAO } from "@/lib/night/venues";
  * - B그룹(광고주 없음): 광고·제휴 입점 문의 카톡 ID.
  */
 function CallBar안쪽({ venue }: { venue: Venue }) {
+  if (venue.contact && venue.contact.rel) {
+    return (
+      <div className="callbar" role="complementary" aria-label="전화 연결">
+        <a href={`tel:${venue.contact.tel}`} aria-label={`전화 걸기 ${venue.contact.phone}`}>{venue.contact.phone}</a>
+      </div>
+    );
+  }
   if (venue.contact) {
     return (
       <div className="callbar" role="complementary" aria-label="전화 연결">

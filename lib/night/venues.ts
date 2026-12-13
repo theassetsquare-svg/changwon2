@@ -44,7 +44,7 @@ export type Venue = {
   /** 2곳 이상 교차 확인된 영업시간만. 미확인이면 undefined. */
   hours?: string;
   /** A그룹만 값이 있다. B그룹은 생략(=undefined) → 고정바에 광고·제휴 문의가 노출된다. */
-  contact?: { nick: string; phone: string; tel: string };
+  contact?: { nick: string; phone: string; tel: string; rel?: string };
   /** 썸네일 그림을 바꿨을 때 캐시를 피하려고 붙이는 판 번호. 없으면 기존 파일명 그대로. */
   ogV?: string;
   ageRange?: string;

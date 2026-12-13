@@ -78,11 +78,18 @@ const 확인머리 = [
   "추정한 값은 적지 않았고 확인된 값만 남겼습니다.",
 ];
 
+/** [유재석홍길동 2026-12-13] 이 쪽에만 붙는 예약담당 연락처(장부 광고주 아님) — 「광고」 라벨 0 · 바 = 번호만 · 관계 고지 = rel */
+const 쪽광고: Record<string, { nick: string; phone: string; tel: string; rel: string }> = {
+  "/club/daejeon-one-night-4/": { nick: "홍길동", phone: "010-3242-1504", tel: "01032421504", rel: "이 페이지의 예약 연락처는 대전원나이트 예약담당 홍길동이 직접 낸 번호로, 업소 제공 정보를 그대로 실었습니다(확인일 2026-12-13). 현장 상황과 다를 수 있으니 방문 전에 확인이 필요합니다." },
+};
+
 export default function NightVenuePage({ venue: 원래 }: { venue: Venue }) {
   const 표 = useThumb();   /* 2026-09-24 쪽마다 고유 카드 */
   const s = useSalt();
-  const venue = 확인가게로(원래);
-  const path = nightPath(venue.slug);
+  const 기본 = 확인가게로(원래);
+  const path = nightPath(기본.slug);
+  const 쪽광 = 쪽광고[path];
+  const venue = (쪽광 ? { ...기본, contact: { nick: 쪽광.nick, phone: 쪽광.phone, tel: 쪽광.tel, rel: 쪽광.rel }, group: "A" } : 기본) as Venue;
   const related = venue.related
     .map((x) => VENUE_BY_SLUG[x])
     .filter(Boolean) as Venue[];
@@ -119,7 +126,7 @@ export default function NightVenuePage({ venue: 원래 }: { venue: Venue }) {
     ...(venue.address ? ([["주소", venue.address]] as [string, string][]) : []),
     ...(venue.hours ? ([["영업시간", venue.hours]] as [string, string][]) : []),
     ["출입 연령", venue.ageBadge ?? "성인 · 신분증 확인"],
-    venue.contact ? ["문의", `${venue.contact.nick} ${venue.contact.phone}`] : ["광고·제휴 입점 문의", "카카오톡 besta12"],
+    venue.contact ? [venue.contact.rel ? "예약담당" : "문의", `${venue.contact.nick} ${venue.contact.phone}`] : ["광고·제휴 입점 문의", "카카오톡 besta12"],
   ];
 
   return (
@@ -150,7 +157,7 @@ export default function NightVenuePage({ venue: 원래 }: { venue: Venue }) {
         </nav>
 
         <article>
-        {venue.contact ? <p className="ad-label" style={{ display: "inline-block", margin: "0 0 10px", padding: "3px 10px", border: "1px solid #c9a227", borderRadius: 4, fontSize: 12, color: "#c9a227", letterSpacing: ".04em" }}>광고</p> : null}
+        {venue.contact && !venue.contact.rel ? <p className="ad-label" style={{ display: "inline-block", margin: "0 0 10px", padding: "3px 10px", border: "1px solid #c9a227", borderRadius: 4, fontSize: 12, color: "#c9a227", letterSpacing: ".04em" }}>광고</p> : null}
         <h1>{h1}</h1>
 
         <p className="night-updated">
@@ -181,7 +188,7 @@ export default function NightVenuePage({ venue: 원래 }: { venue: Venue }) {
               {facts.map(([k, v], i) => (
                 <tr key={i}>
                   <th scope="row">{k}</th>
-                  <td>{v}</td>
+                  <td>{k === "예약담당" && venue.contact?.rel ? <a href={`tel:${venue.contact.tel}`}>{v}</a> : v}</td>
                 </tr>
               ))}
             </tbody>
@@ -244,7 +251,7 @@ export default function NightVenuePage({ venue: 원래 }: { venue: Venue }) {
         </div>
 
         <p className="night-checked">
-          {venue.contact ? "광고 · 업소 담당자 제공 연락처 · " : "공개된 자료 기준 · 업소와 제휴 관계 없음 · "}
+          {venue.contact?.rel ? "업소 제공 정보 · " : venue.contact ? "광고 · 업소 담당자 제공 연락처 · " : "공개된 자료 기준 · 업소와 제휴 관계 없음 · "}
           확인일 <time dateTime="2026-09-25">2026년 9월 25일</time>. 운영 사정에 따라 내용은 바뀔 수 있으니 방문 전에 다시 확인해 주십시오.
         </p>
         </article>
@@ -265,7 +272,7 @@ export default function NightVenuePage({ venue: 원래 }: { venue: Venue }) {
       </main>
       </>, s)}
 
-      <NightFooter 광고쪽={!!venue.contact} />
+      <NightFooter 광고쪽={!!venue.contact} 고지={venue.contact?.rel} />
       <CallBar venue={venue} />
     </>
   );
