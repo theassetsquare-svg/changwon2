@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "postbuild": "node scripts/thin-names.js"
+    "postbuild": "node scripts/thin-names.js && (node scripts/rss-from-out.mjs out || true)"
   },
   "dependencies": {
     "next": "16.2.4",
