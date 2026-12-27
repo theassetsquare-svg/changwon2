@@ -80,7 +80,6 @@ const 확인머리 = [
 
 /** [유재석홍길동 2026-12-13] 이 쪽에만 붙는 예약담당 연락처(장부 광고주 아님) — 「광고」 라벨 0 · 바 = 번호만 · 관계 고지 = rel */
 const 쪽광고: Record<string, { nick: string; phone: string; tel: string; rel: string }> = {
-  "/club/daejeon-one-night-4/": { nick: "홍길동", phone: "010-3242-1504", tel: "01032421504", rel: "이 페이지의 예약 연락처는 대전원나이트 예약담당 홍길동이 직접 낸 번호로, 업소 제공 정보를 그대로 실었습니다(확인일 2026-12-13). 현장 상황과 다를 수 있으니 방문 전에 확인이 필요합니다." },
 };
 
 export default function NightVenuePage({ venue: 원래 }: { venue: Venue }) {
@@ -126,7 +125,7 @@ export default function NightVenuePage({ venue: 원래 }: { venue: Venue }) {
     ...(venue.address ? ([["주소", venue.address]] as [string, string][]) : []),
     ...(venue.hours ? ([["영업시간", venue.hours]] as [string, string][]) : []),
     ["출입 연령", venue.ageBadge ?? "성인 · 신분증 확인"],
-    venue.contact ? [venue.contact.rel ? "예약담당" : "문의", `${venue.contact.nick} ${venue.contact.phone}`] : ["광고·제휴 입점 문의", "카카오톡 besta12"],
+    venue.contact ? [venue.contact.rel ? "예약담당" : "문의", `${venue.contact.nick} ${venue.contact.phone}`] : /^대전(원|세븐)나이트$/.test(venue.name) ? ["광고문의", "카톡 besta12"] : ["광고·제휴 입점 문의", "카카오톡 besta12"],
   ];
 
   return (

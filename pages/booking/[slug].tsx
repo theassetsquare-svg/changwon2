@@ -395,7 +395,6 @@ function 읽기전정리(venue: BookingVenue, facts: [string, string][], 씨: st
 /** [유재석홍길동 2026-12-13] 이 쪽에만 붙는 예약담당 연락처(장부 광고주 아님) — 「광고」 라벨 0 · 바 = 가게 예약담당 닉 번호 · 관계 고지 = rel */
 const 쪽광고: Record<string, { nick: string; phone: string; tel: string; rel: string; ogAlt: string }> = {
   "/booking/dapsimni-miracle-night/": { nick: "유재석", phone: "010-8156-6558", tel: "01081566558", rel: "이 페이지의 예약 연락처는 답십리미라클나이트 예약담당 유재석이 직접 낸 번호로, 업소 제공 정보를 그대로 실었습니다(확인일 2026-12-13). 현장 상황과 다를 수 있으니 방문 전에 확인이 필요합니다.", ogAlt: "답십리미라클나이트 · 유재석 · 010-8156-6558" },
-  "/booking/daejeon-one-night-4/": { nick: "홍길동", phone: "010-3242-1504", tel: "01032421504", rel: "이 페이지의 예약 연락처는 대전원나이트 예약담당 홍길동이 직접 낸 번호로, 업소 제공 정보를 그대로 실었습니다(확인일 2026-12-13). 현장 상황과 다를 수 있으니 방문 전에 확인이 필요합니다.", ogAlt: "대전원나이트 · 홍길동 · 010-3242-1504" },
 };
 /** 2026-09-25 — 장부(naver-watch data/shops)의 verified 값만. 없으면 undefined(쪽에서 뺀다) */
 type 확인가게 = { name: string; isAdvertiser: boolean; address?: string; openingHours?: string; telephone?: string; nickname?: string };
@@ -480,7 +479,7 @@ export default function BookingVenuePage({
     ["출입 연령", venue.ageBadge ?? "성인 · 신분증 확인"],
     venue.contact
       ? ["문의", `${venue.contact.nick} ${venue.contact.phone}`]
-      : ["광고·제휴 입점 문의", "카카오톡 besta12"],
+      : /^대전(원|세븐)나이트$/.test(venue.name) ? ["광고문의", "카톡 besta12"] : ["광고·제휴 입점 문의", "카카오톡 besta12"],
   ];
 
   /* 화면 차례대로 글을 먼저 만든다 — 가게이름 횟수를 셀 수 있게 */

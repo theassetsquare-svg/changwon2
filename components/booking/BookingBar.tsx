@@ -35,7 +35,7 @@ function BookingBar안쪽({ venue }: { venue: BookingVenue }) {
   return (
     <div className="callbar" role="complementary" aria-label="광고 제휴 문의">
       <span>
-        광고·제휴 입점 문의 카톡 <b>{AD_KAKAO}</b>
+        {/^대전(원|세븐)나이트$/.test(venue.name) ? "광고문의" : "광고·제휴 입점 문의"} 카톡 <b>{AD_KAKAO}</b>
       </span>
     </div>
   );

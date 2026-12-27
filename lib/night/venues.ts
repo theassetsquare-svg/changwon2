@@ -1092,8 +1092,7 @@ export const VENUES: Venue[] = [
   {
     slug: "daejeon-seven-3",
     name: "대전세븐나이트",
-    group: "A",
-    contact: { nick: "영탁", phone: "010-7770-0869", tel: "01077700869" },
+    group: "B",
     ogV: "-v2",
     region: "대전 중구 유천동",
     locality: "중구",
