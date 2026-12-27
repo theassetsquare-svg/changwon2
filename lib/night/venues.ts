@@ -206,11 +206,10 @@ export const VENUES: Venue[] = [
   {
     slug: "changwon-lululala-night",
     name: "창원룰루랄라나이트",
-    group: "A",
+    group: "B",
     region: "경남 창원시 성산구 상남동",
     locality: "창원시 성산구",
     addressRegion: "경상남도",
-    contact: { nick: "로또", phone: "010-7528-4936", tel: "01075284936" },
     address: "경남 창원시 성산구 마디미로43번길 10 (상남동 22-4), 모아엔트몰 지하 3층",
     addressVerified: true,
     hours: "매일 19:00 ~ 다음 날 05:00",
@@ -219,7 +218,7 @@ export const VENUES: Venue[] = [
     title: "창원룰루랄라나이트 상남동 하룻밤 시간표",
     description:
       "창원룰루랄라나이트의 저녁 일곱 시부터 새벽 다섯 시까지를 시간 단위로 끊어 정리했습니다. 언제 홀이 차고 언제 자리가 아깝게 비는지, 만 27세 이상 확인하세요.",
-    ogAlt: "창원룰루랄라나이트 · 담당 로또 전화번호 표기 안내 카드 — 경남 창원 상남동, 만 27세 이상",
+    ogAlt: "창원룰루랄라나이트 · 광고문의 카톡 besta12 안내 카드 — 경남 창원 상남동, 만 27세 이상",
     answer:
       "창원룰루랄라나이트는 경상남도 창원시 성산구 상남동에 있는 나이트클럽입니다. 모아엔트몰 지하 3층 약 457평 규모로 2019년 11월 문을 열었고, 만 27세 이상만 출입할 수 있습니다.",
     sections: [
