@@ -16,10 +16,8 @@
   "불광동호박나이트": {
    "id": "bulgwang-hobak",
    "name": "불광동호박나이트",
-   "isAdvertiser": true,
-   "address": "서울 은평구 통일로 730 (불광동 281-92) 지하",
-   "telephone": "010-2221-1937",
-   "nickname": "손흥민"
+   "isAdvertiser": false,
+   "address": "서울 은평구 통일로 730 (불광동 281-92) 지하"
   },
   "부평키스나이트": {
    "id": "bupyeong-kiss",
@@ -30,11 +28,9 @@
   "부산아시아드나이트": {
    "id": "busan-asiad",
    "name": "부산아시아드나이트",
-   "isAdvertiser": true,
+   "isAdvertiser": false,
    "address": "부산 동래구 온천장로107번길 32 (온천동 137)",
-   "openingHours": "월~토 오후 7시~새벽 5시 · 일요일 정기휴무",
-   "telephone": "010-3614-1056",
-   "nickname": "새우깡"
+   "openingHours": "월~토 오후 7시~새벽 5시 · 일요일 정기휴무"
   },
   "창원룰루랄라나이트": {
    "id": "changwon-lululala",
