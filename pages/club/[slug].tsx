@@ -271,7 +271,7 @@ export default function NightVenuePage({ venue: 원래 }: { venue: Venue }) {
       </main>
       </>, s)}
 
-      <NightFooter 광고쪽={!!venue.contact} 고지={venue.contact?.rel} />
+      <NightFooter 가게={venue.name} 광고쪽={!!venue.contact} 고지={venue.contact?.rel} />
       <CallBar venue={venue} />
     </>
   );
